@@ -75,24 +75,24 @@ android {
 
 dependencies {
     // Compose BOM
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
     implementation(composeBom)
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.activity:activity-compose:1.13.0")
-    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
+    implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
 
     // Ktor Server
-    implementation("io.ktor:ktor-server-netty:3.6.0") {
+    implementation("io.ktor:ktor-server-netty:3.6.2") {
         // Ktor 3.6+ pulls in HTTP/3 with desktop-only QUIC native jars (linux/osx/windows)
         exclude(group = "io.netty", module = "netty-codec-native-quic")
     }
-    implementation("io.ktor:ktor-server-content-negotiation:3.6.0")
-    implementation("io.ktor:ktor-server-sse:3.6.0")
-    implementation("io.ktor:ktor-serialization-kotlinx-json:3.6.0")
+    implementation("io.ktor:ktor-server-content-negotiation:3.6.2")
+    implementation("io.ktor:ktor-server-sse:3.6.2")
+    implementation("io.ktor:ktor-serialization-kotlinx-json:3.6.2")
 
     // Serialization
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
     // Icons (MDI via mikepenz Iconics)
     implementation("com.mikepenz:iconics-core:5.6.0")
@@ -123,8 +123,8 @@ dependencies {
     testImplementation("androidx.compose.ui:ui-test-junit4")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
     testImplementation("junit:junit:4.13.2")
-    testImplementation("io.ktor:ktor-server-test-host:3.6.0")
-    testImplementation("org.robolectric:robolectric:4.17")
-    testImplementation("io.github.takahirom.roborazzi:roborazzi:1.77.0")
-    testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.77.0")
+    testImplementation("io.ktor:ktor-server-test-host:3.6.2")
+    testImplementation("org.robolectric:robolectric:4.18.1")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi:1.80.0")
+    testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.80.0")
 }
